@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\TodoApp.Core\TodoApp.Core\TodoApp.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.1" />
+    <PackageReference Include="OxyPlot.Wpf" Version="2.1.2" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <SkipMicrosoftTargetPlatformCheck>true</SkipMicrosoftTargetPlatformCheck>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <DisableXamlDebugging>true</DisableXamlDebugging>
+  </PropertyGroup>
+
+</Project>
